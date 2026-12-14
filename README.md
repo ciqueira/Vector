@@ -1,5 +1,7 @@
 # Vector
 
+> This project has been discontinued. Thank you all for your support, and to everyone who used this OFX.
+
 Vector brings look-development tools for split-tone and saturation operations
 into a single OFX. It keeps related adjustments together, uses the incoming RGB
 signal as the reference, and reduces the need to stack several small tools for
